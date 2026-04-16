@@ -1,0 +1,9 @@
+<?php use function Src\Core\e; ?>
+<div class="row g-4">
+    <div class="col-lg-5"><div class="card border-0 shadow-sm h-100"><img src="<?= e($response['photo_path'] ?: 'https://placehold.co/800x500?text=No+Photo') ?>" class="card-img-top ad-cover" alt="Фото"><div class="card-body"><h1 class="h3"><?= e($response['title']) ?></h1><p><strong>Кличка:</strong> <?= e($response['pet_name'] ?: 'Не указана') ?></p><p><strong>Порода:</strong> <?= e($response['breed_name'] ?: 'Не указана') ?></p><p><strong>Район:</strong> <?= e($response['district_name'] ?: 'Не указан') ?></p><p><strong>Адрес:</strong> <?= e($response['address'] ?: 'Не указан') ?></p></div></div></div>
+    <div class="col-lg-7">
+        <div class="card border-0 shadow-sm mb-4"><div class="card-body"><h2 class="h4">Ваш отклик</h2><p class="mb-2"><strong>ID:</strong> #<?= (int)$response['response_id'] ?></p><p class="mb-2"><strong>Дата:</strong> <?= e($response['response_created_at']) ?></p><p class="mb-0"><strong>Статус:</strong> <?= e($response['response_status']) ?></p></div></div>
+        <div class="card border-0 shadow-sm mb-4"><div class="card-body"><h2 class="h4">Описание объявления</h2><p class="mb-0"><?= nl2br(e($response['description'])) ?></p></div></div>
+        <div class="card border-0 shadow-sm"><div class="card-body"><h2 class="h4">Контакты автора</h2><p class="mb-2"><strong>Имя:</strong> <?= e($response['owner_name'] ?: 'Пользователь') ?></p><p class="mb-2"><strong>Телефон:</strong> <?= e($response['owner_phone'] ?: 'Не указан') ?></p><p class="mb-3"><strong>Email:</strong> <?= e($response['owner_email']) ?></p><div class="d-flex gap-2"><a href="/profile" class="btn btn-outline-secondary">Назад</a><a href="/ads/<?= (int)$response['ad_id'] ?>" class="btn btn-primary">Открыть объявление</a></div></div></div>
+    </div>
+</div>

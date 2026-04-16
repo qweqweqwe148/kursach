@@ -1,0 +1,7 @@
+body { background: #f6f8fb; }
+.hero-card { border: 1px solid rgba(0,0,0,.04); }
+.ad-cover { height: 220px; object-fit: cover; }
+.map-box { height: 360px; border-radius: 16px; }
+.card { border-radius: 20px; }
+.btn { border-radius: 12px; }
+.form-control, .form-select { border-radius: 12px; }
